@@ -55,11 +55,11 @@ $$\hat{y} = 2.9367 + 10.8029\,x_1 + 3.4677\,x_2 - 2.7853\,x_3 - 9.9286\,x_{4\_2}
 ---
 
 ## Repository Structure
-- `regression_analysis.R` — Complete R script covering cleaning, modeling, diagnostics, variable selection, and Ridge regression
-- `cleaned_data.txt` — Final cleaned dataset ($N = 156$) after outlier and influence removal
-- `report.pdf` — Full 43-page Turkish academic report with all plots and R outputs
+- `AnalizKodlar.R` — Complete R script covering cleaning, modeling, diagnostics, variable selection, and Ridge regression
+- `veriler.txt` — Final cleaned dataset ($N = 156$) after outlier and influence removal
+- `AnalizRapor.pdf` — Full 43-page Turkish academic report with all plots and R outputs
 
-> **Note:** The R script documents the full preprocessing pipeline starting from the raw dataset (`veriler.txt`, $N = 190$). The `cleaned_data.txt` file included in this repository corresponds to the cleaned `last_data` stage.
+> **Note:** The R script documents the full preprocessing pipeline starting from the raw dataset (`veriler.txt`, $N = 190$). The `veriler.txt` file included in this repository corresponds to the cleaned `last_data` stage.
 
 ## R Packages Used
 `ggplot2`, `nortest`, `MASS`, `GGally`, `lmtest`, `car`, `perturb`, `olsrr`, `stats`
