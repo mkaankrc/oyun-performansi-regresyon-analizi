@@ -55,11 +55,11 @@ $$\hat{y} = 2.9367 + 10.8029\,x_1 + 3.4677\,x_2 - 2.7853\,x_3 - 9.9286\,x_{4\_2}
 ---
 
 ## Depo İçeriği
-- `regression_analysis.R` — Tüm veri temizliği, varsayım testleri, değişken seçimi ve Ridge regresyon kodları
-- `cleaned_data.txt` — Aykırı ve etkili gözlemlerden temizlenmiş nihai veri seti ($N = 156$)
-- `report.pdf` — Tüm grafik ve R çıktılarını içeren 43 sayfalık detaylı analiz raporu
+- `AnalizKodlar.R` — Tüm veri temizliği, varsayım testleri, değişken seçimi ve Ridge regresyon kodları
+- `veriler.txt` — Aykırı ve etkili gözlemlerden temizlenmiş nihai veri seti ($N = 156$)
+- `AnalizRapor.pdf` — Tüm grafik ve R çıktılarını içeren 43 sayfalık detaylı analiz raporu
 
-> **Not:** R betiği ham veri (`veriler.txt`, $N = 190$) üzerinden adım adım temizleme sürecini göstermektedir. Depoda paylaşılan `cleaned_data.txt` dosyası temizleme sonrası elde edilen nihai veri setine (`last_data`) karşılık gelmektedir.
+> **Not:** R betiği ham veri (`veriler.txt`, $N = 190$) üzerinden adım adım temizleme sürecini göstermektedir. Depoda paylaşılan `veriler.txt` dosyası temizleme sonrası elde edilen nihai veri setine (`last_data`) karşılık gelmektedir.
 
 ## Kullanılan R Paketleri
 `ggplot2`, `nortest`, `MASS`, `GGally`, `lmtest`, `car`, `perturb`, `olsrr`, `stats`
